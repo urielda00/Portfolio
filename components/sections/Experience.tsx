@@ -1,17 +1,24 @@
 const roles = [
   {
-    title: "Software Developer",
-    company: "Azrieli College of Engineering",
-    dates: "2026 - Present",
+    title: "Finance AI & Automation Specialist",
+    company: "Mobileye",
+    dates: "Oct 2026 - Present",
     description:
-      "Building and owning production software and infrastructure, including end-to-end application development, systems used by hundreds of users, CI/CD, Linux environments and AI/HPC infrastructure.",
+      "Designing and developing Python-based automations and internal applications for Finance and SOX processes, including system architecture, workflow orchestration, data integrations, and process optimization.",
   },
   {
     title: "AI Automation Developer",
     company: "Place-IL & 8200 for Businesses",
-    dates: "2026 - Present",
+    dates: "Jun 2026 - Oct 2026",
     description:
       "Designing and implementing AI-powered business automations end-to-end - from process analysis and requirements to production workflows, integrations, monitoring and human review.",
+  },
+  {
+    title: "Software Developer",
+    company: "Azrieli College of Engineering",
+    dates: "Jan 2026 - Oct 2026",
+    description:
+      "Building and owning production software and infrastructure, including end-to-end application development, systems used by hundreds of users, CI/CD, Linux environments and AI/HPC infrastructure.",
   },
   {
     title: "Full-Stack Developer",

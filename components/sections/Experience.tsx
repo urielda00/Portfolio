@@ -1,10 +1,10 @@
 const roles = [
   {
-    title: "Finance AI & Automation Specialist",
+    title: "Software Engineer | System Architecture & AI Automation",
     company: "Mobileye",
     dates: "Oct 2026 - Present",
     description:
-      "Designing and developing Python-based automations and internal applications for Finance and SOX processes, including system architecture, workflow orchestration, data integrations, and process optimization.",
+      "Leading the end-to-end design and development of an internal Finance Automation Platform, centralizing and automating financial and SOX-related processes.\n\nResponsible for system architecture, full-stack development, Python-based automation, enterprise data integrations, database design, workflow orchestration, authentication, access control, and auditability.\n\nBuilding scalable infrastructure to support automated financial workflows, reporting, and future AI-driven capabilities.",
   },
   {
     title: "AI Automation Developer",
@@ -71,7 +71,7 @@ export default function Experience() {
                   {role.title}
                 </h3>
                 <p className="mt-1.5 text-sm font-semibold text-sky-800">{role.company}</p>
-                <p className="mt-3.5 leading-7 text-zinc-600">{role.description}</p>
+                <p className="mt-3.5 whitespace-pre-line leading-7 text-zinc-600">{role.description}</p>
               </div>
             </li>
           ))}

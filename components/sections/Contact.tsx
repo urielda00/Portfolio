@@ -42,7 +42,7 @@ export default function Contact() {
           </a>
 
           <a
-            href="/resume/uriel-dahan-resume.pdf"
+            href="/resume/Uriel_Dahan_Resume.pdf"
             target="_blank"
             rel="noreferrer"
             className="rounded-lg border border-zinc-300 px-5 py-3 text-sm font-medium text-zinc-900 transition hover:bg-zinc-100"

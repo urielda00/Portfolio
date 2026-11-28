@@ -73,7 +73,7 @@ export default function Hero() {
               View My Work
             </a>
             <a
-              href="/resume/uriel-dahan-resume.pdf"
+              href="/resume/Uriel_Dahan_Resume.pdf"
               target="_blank"
               rel="noreferrer"
               className="rounded-md border border-zinc-300 bg-white px-5 py-3 text-sm font-semibold text-zinc-900 transition-colors hover:border-[#0b5e7a]/50 hover:bg-[#0b5e7a]/[0.04] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b5e7a]"
